@@ -1,0 +1,6 @@
+{
+  "name": "분실물 보관 · 기한 관리 대장",
+  "description": "분실물 등록·목록 관리(Firestore) 및 보관 기한 판정 도구",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
